@@ -1,0 +1,5 @@
+2026-06-09 11:51:34.403 IST [16924] LOG:  starting PostgreSQL 18.4 on x86_64-windows, compiled by msvc-19.44.35226, 64-bit
+2026-06-09 11:51:34.410 IST [16924] LOG:  listening on IPv6 address "::1", port 5432
+2026-06-09 11:51:34.410 IST [16924] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-09 11:51:34.607 IST [28924] LOG:  database system was shut down at 2026-06-09 11:51:05 IST
+2026-06-09 11:51:34.621 IST [16924] LOG:  database system is ready to accept connections
